@@ -95,6 +95,7 @@ You might also be looking for something far less specific and here are some sugg
 - [Awesome Nextflow](https://github.com/nextflow-io/awesome-nextflow)
 - [awesome-etl](https://github.com/pawl/awesome-etl)
 - [Awesome Business Intelligence](https://github.com/thenaturalist/awesome-business-intelligence)
+- [ReMynd](https://remyndai.com) - Desktop app that gives your computer local photographic memory for you and your AI agents. Works with Claude Code, Codex, or any MCP agent on the free plan; local transcription and zero-retention cloud AI endpoints.
 
 
 
